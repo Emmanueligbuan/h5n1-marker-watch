@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "H5N1 Marker Watch: Antiviral-Resistance and Mammalian-Adaptation Markers in Public U.S. Influenza A(H5N1) Sequences, Alongside CDC Wastewater H5 Detections"
+authors:
+  - family-names: Igbuan
+    given-names: Emmanuel Akhigbe
+    orcid: "https://orcid.org/0009-0009-8469-1649"
+    affiliation: "Independent Researcher, Rochester, Minnesota, USA"
+date-released: 2026-10-29
+license: CC-BY-4.0
+doi: 10.20944/preprints202610.2939.v1
+identifiers:
+  - type: doi
+    value: 10.20944/preprints202610.2939.v1
+    description: Preprint on Preprints.org
+  - type: doi
+    value: 10.5281/zenodo.24550100
+    description: Archived copy on Zenodo
+keywords:
+  - "H5N1"
+  - "influenza A(H5N1)"
+  - "antiviral resistance"
+  - "wastewater surveillance"
+preferred-citation:
+  type: article
+  title: "H5N1 Marker Watch: Antiviral-Resistance and Mammalian-Adaptation Markers in Public U.S. Influenza A(H5N1) Sequences, Alongside CDC Wastewater H5 Detections"
+  authors:
+    - family-names: Igbuan
+      given-names: Emmanuel Akhigbe
+      orcid: "https://orcid.org/0009-0009-8469-1649"
+  year: 2026
+  doi: 10.20944/preprints202610.2939.v1
+  publisher:
+    name: Preprints.org
